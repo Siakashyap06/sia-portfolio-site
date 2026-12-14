@@ -555,6 +555,56 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin-top:18px}
 .co-open{font-size:13.5px;color:var(--ink-2);text-decoration:none;padding:6px 4px}
 .co-frame{display:block;width:100%;height:min(78vh,760px);border:0;background:#fff}
 @media (max-width:640px){.co-frame{height:70vh}}
+
+.nk-tests{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.nk-tests div{background:var(--card);border-radius:14px;padding:16px 18px;display:grid;gap:4px}
+.nk-tests b{font-weight:600;color:var(--ink)}
+.nk-tests span{font-size:14.5px;color:var(--ink-2)}
+@media (max-width:760px){.nk-tests{grid-template-columns:1fr}}
+.nk-sk img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px;box-shadow:0 0 0 1px var(--line);display:block}
+.nk-sk figure.on img{box-shadow:0 0 0 2px var(--accent)}
+/* ---- Nook ---- */
+.nk-asm{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,4vw,48px);counter-reset:a}
+.nk-asm li{counter-increment:a;display:grid;grid-template-columns:34px 1fr;gap:10px;padding:16px 0;border-top:1px solid var(--line);color:var(--ink-2);font-size:15.5px;line-height:1.5}
+.nk-asm li::before{content:counter(a,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--muted);padding-top:3px}
+.nk-asm li.bet{color:var(--ink)}
+.nk-asm li.bet::after{content:"The live-conditions concept bets on this";grid-column:2;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.nk-concepts{display:grid;gap:clamp(18px,3vw,28px)}
+.nk-c{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(18px,3.5vw,44px);align-items:center;padding:clamp(16px,2.4vw,26px);border-radius:18px;border:1px solid var(--line)}
+.nk-c.chosen{background:var(--card);border-color:var(--accent)}
+.nk-c img{width:100%;border-radius:12px;display:block;box-shadow:0 0 0 1px var(--line)}
+.nk-c .copy{display:grid;gap:10px;align-content:start}
+.nk-c h3{font-size:clamp(22px,2.4vw,28px);line-height:1.15}
+.nk-c p{color:var(--ink-2);font-size:15.5px}
+.nk-c .fl{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(--ink)}
+.nk-tag{justify-self:start;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:var(--accent);color:var(--accent-ink)}
+.nk-task{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);margin-top:clamp(20px,3vw,32px);padding:clamp(18px,2.6vw,28px);border-radius:18px;background:var(--dark);color:var(--dark-ink)}
+.nk-task .label{color:var(--dark-muted)}
+.nk-task blockquote{margin:8px 0 0;font-family:var(--serif);font-size:clamp(18px,1.9vw,22px);line-height:1.4}
+.nk-task ol{margin:8px 0 0;padding-left:20px;display:grid;gap:8px;color:var(--dark-ink);font-size:15px}
+.nk-strip{grid-auto-columns:minmax(150px,1fr)}
+.nk-strip .iphone{width:100%}
+.nk-q{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 8px}
+.nk-q div{border-left:2px solid var(--accent);padding:4px 0 4px 16px;display:grid;gap:4px}
+.nk-q b{font-family:var(--mono);font-weight:400;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.nk-q p{font-family:var(--serif);font-size:clamp(19px,2vw,23px);line-height:1.35;color:var(--ink)}
+.nk-mock{margin:0;border-radius:22px;overflow:hidden;background:var(--dark)}
+.nk-mock img{display:block;width:100%;height:auto}
+.nk-show{background:var(--dark);border-radius:22px;padding:clamp(40px,5vw,72px) clamp(16px,4vw,56px);display:flex;justify-content:center;align-items:center;gap:clamp(14px,3vw,48px)}
+.nk-show .iphone{width:min(250px,28%);flex:none}
+.nk-show .iphone:nth-child(2){width:min(285px,32%)}
+.nk-scope{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.nk-scope > div{border-radius:16px;padding:20px;display:grid;gap:10px;align-content:start;border:1px solid var(--line)}
+.nk-scope > div:nth-child(2){background:var(--card)}
+.nk-scope > div:nth-child(3){background:var(--dark);border-color:var(--dark);color:var(--dark-ink)}
+.nk-scope > div:nth-child(3) .label{color:var(--dark-muted)}
+.nk-scope ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.nk-scope li{font-size:15px;line-height:1.45;padding-left:16px;position:relative}
+.nk-scope li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.45}
+.nk-scope > div:not(:nth-child(3)) li{color:var(--ink-2)}
+@media (max-width:860px){.nk-c,.nk-task{grid-template-columns:1fr}.nk-scope{grid-template-columns:1fr}}
+@media (max-width:640px){.nk-asm,.nk-q{grid-template-columns:1fr}}
+@media (max-width:600px){.nk-show .iphone,.nk-show .iphone:nth-child(2){width:44%}.nk-show > :nth-child(3){display:none}}
 </style>
 
 </head>
@@ -1431,6 +1481,144 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin-top:18px}
     </div>
   </section>
 
+  <a class="next" href="#nook"><div><span class="label">Next project</span><h2>Nook</h2></div><span class="btn ghost">View <span class="arr">↗</span></span></a>
+</main>
+
+<!-- ================= NOOK ================= -->
+<main class="view wrap" id="v-nook" data-view="nook" hidden>
+  <section class="cs-top">
+    <a class="back" href="#product-design">← Product Design</a>
+    <span class="label">UI/UX case study · Mobile web app</span>
+    <h1 class="cs-title">Nook</h1>
+    <p class="cs-sub">Find a café seat before you walk over, with live crowd updates from the people already there.</p>
+    <div class="tldr">
+      <div><span class="label">Problem</span><p>Finding a café seat means checking apps, walking over and hoping. Every wrong guess eats into time meant for work.</p></div>
+      <div><span class="label">My role</span><p><strong>Sole Product Designer &amp; Developer</strong></p><p>Concept, flows, UI, usability testing and the working MVP.</p></div>
+      <div><span class="label">Outcome</span><p>A working mobile MVP with a live crowd map, a “when to go” chart, and a two-tap update that earns perks at nearby cafés.</p></div>
+    </div>
+    <div class="facts">
+      <div><span class="label">Timeline</span><p>6 weeks</p></div>
+      <div><span class="label">Year</span><p>2026</p></div>
+      <div><span class="label">Platform</span><p>Mobile web app</p></div>
+      <div><span class="label">Tools</span><p>Figma, Figma Make, Claude Code, GitHub Pages</p></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:22px"><a class="btn" href="https://siakashyap06.github.io/little-space/" target="_blank" rel="noopener">Try the MVP <span class="arr">↗</span></a></div>
+  </section>
+
+  <figure class="nk-mock" data-r="img"><img src="nook/mock-hero.webp?v=3" alt="Three Nook screens: café details, the café map in front, and the update confirmation"></figure>
+
+  <section class="block">
+    <span class="label"><span class="num">01</span> The problem</span>
+    <div data-r class="prose">
+      <h2>Finding a seat shouldn’t cost you your work time</h2>
+      <p>When students and remote workers head to a café, the job isn’t “find the best café.” It’s “find a seat nearby, quickly, so I can start working.”</p>
+      <p>Today that means checking a few apps, walking over and hoping. A full café means another walk and more lost time.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">02</span> The insight</span>
+    <div data-r class="prose">
+      <p class="statement">Ratings tell you a café is good. Nobody tells you if it has a seat right now.</p>
+      <p>Popular times are estimates and reviews are weeks old. The people in the café right now know best.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">03</span> Sketching</span>
+    <div class="prose wide">
+      <h2>Three ideas, one direction</h2>
+      <p style="max-width:66ch">I sketched three concepts and took live café conditions forward.</p>
+      <div class="phone-row c3 nk-sk" data-r="img">
+        <figure><img src="nook/sketch-intent.webp" alt="Paper sketches of the intent-based concept" loading="lazy"><figcaption>Intent-based matching</figcaption></figure>
+        <figure class="on"><img src="nook/sketch-live.webp" alt="Paper sketches of the live conditions concept" loading="lazy"><figcaption><b>Live café conditions · chosen</b></figcaption></figure>
+        <figure><img src="nook/sketch-route.webp" alt="Paper sketches of the route planner concept" loading="lazy"><figcaption>Café-hopping route planner</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">04</span> The solution</span>
+    <div class="prose wide">
+      <h2>Nook in three moves</h2>
+      <div class="phone-row c3" data-r="img">
+        <figure><div class="iphone"><img src="nook/app-map.webp" alt="Map of cafés with crowd-level pins" loading="lazy"></div><figcaption><b>See it on the map</b>Every pin shows how busy a café is right now.</figcaption></figure>
+        <figure><div class="iphone"><img src="nook/app-details.webp" alt="Café details with a when-to-go chart" loading="lazy"></div><figcaption><b>Decide in one tap</b>Live status, when it’s usually quieter, and reviews.</figcaption></figure>
+        <figure><div class="iphone"><img src="nook/app-update1.webp" alt="Share an update with a +10 points card" loading="lazy"></div><figcaption><b>Share an update</b>Two quick steps, +10 points toward café perks.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">05</span> Testing &amp; iteration</span>
+    <div class="prose wide">
+      <h2>Three rounds of feedback, four key changes</h2>
+      <div class="nk-tests" data-r>
+        <div><b>Round 1 · Usability test</b><span>Task-based test of the Figma flow: find a quiet café to work in, check it, share an update.</span></div>
+        <div><b>Round 2 · Critique</b><span>The flow worked, but why would users or cafés take part?</span></div>
+        <div><b>Round 3 · MVP test</b><span>The same tasks on the working mobile app.</span></div>
+      </div>
+      <p style="max-width:66ch;margin-top:6px">In every round I watched for two things: do people trust the status enough to decide, and is sharing quick enough to bother?</p>
+      <div class="changes">
+        <article class="change-item">
+          <div class="ba2"><figure><div class="iphone"><img src="nook/v1-details.webp" alt="Before: a single right-now status" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="nook/v2-details.webp" alt="After: status with update time, report count and confidence" loading="lazy"></div><figcaption>After</figcaption></figure></div>
+          <div class="change-copy"><span class="num">01</span><h3>A status with its evidence</h3><p>“Right now: Moderate” on its own felt like a guess. Now every status shows when it was updated, how many reports it’s based on, and a confidence level.</p><p class="why"><b>What testing showed · Round 1</b> Testers wanted to know how fresh a status was before trusting it. Trust, not more features, was what held them back.</p></div>
+        </article>
+
+        <article class="change-item">
+          <div class="ba2"><figure><div class="iphone"><img src="nook/v2-thanks.webp" alt="Before: a thank-you with no reward" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="nook/app-confirm.webp" alt="After: +10 points earned" loading="lazy"></div><figcaption>After</figcaption></figure></div>
+          <div class="change-copy"><span class="num">02</span><h3>A reason to share</h3><p>Every update now earns +10 points, which unlock perks at nearby cafés during their quiet hours.</p><p class="why"><b>What critique showed · Round 2</b> Sharing helped strangers, not you, and a café marked “Very busy” could lose customers. Off-peak perks give both sides a reason to join.</p></div>
+        </article>
+
+        <article class="change-item">
+          <div class="ba2"><figure><div class="iphone"><img src="nook/v3-explore.webp" alt="Before: a preview screen between map and café" loading="lazy"></div><figcaption>Before · Figma</figcaption></figure><figure><div class="iphone"><img src="nook/app-map.webp" alt="After: the map is the main screen" loading="lazy"></div><figcaption>After · MVP</figcaption></figure></div>
+          <div class="change-copy"><span class="num">03</span><h3>Less reading, more map</h3><p>The map became the home screen. Pins show café names and crowd level, and getting to a café takes two taps instead of three.</p><p class="why"><b>What testing showed · Round 3</b> The header took half the screen and an extra preview step sat between the map and the café. Fewer steps got people to a decision faster.</p></div>
+        </article>
+
+        <article class="change-item">
+          <div class="ba2"><figure><div class="iphone"><img src="nook/v3-step1.webp" alt="Before: long options and an ignored points note" loading="lazy"></div><figcaption>Before · Figma</figcaption></figure><figure><div class="iphone"><img src="nook/app-update1.webp" alt="After: short options and a +10 points card" loading="lazy"></div><figcaption>After · MVP</figcaption></figure></div>
+          <div class="change-copy"><span class="num">04</span><h3>The reward shows up when you act</h3><p>Options got shorter, and the +10 points card now appears right after you tap.</p><p class="why"><b>What testing showed · Round 3</b> The points note at the bottom got ignored, so the reward wasn’t motivating anyone. Moving it to the moment of action made it visible.</p></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">06</span> More from feedback</span>
+    <div class="prose wide">
+      <h2>Built around how people use it</h2>
+      <div class="phone-row c4" data-r="img">
+        <figure><div class="iphone"><img src="nook/app-saved.webp" alt="Saved: Quiet now list" loading="lazy"></div><figcaption><b>Quiet now</b>Saved places plus a live list of quiet cafés.</figcaption></figure>
+        <figure><div class="iphone"><img src="nook/app-filters.webp" alt="Grouped filters" loading="lazy"></div><figcaption><b>Grouped filters</b>Wi-Fi, outlets, seats free now and more.</figcaption></figure>
+        <figure><div class="iphone"><img src="nook/app-area.webp" alt="Choose an area" loading="lazy"></div><figcaption><b>Any neighborhood</b>Jump to 7 NYC neighborhoods.</figcaption></figure>
+        <figure><div class="iphone"><img src="nook/app-me.webp" alt="Me tab with points and rewards" loading="lazy"></div><figcaption><b>A simple Me tab</b>Points, nearby rewards and codes.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">07</span> The MVP</span>
+    <div class="prose wide">
+      <h2>See it in action</h2>
+      <div class="walk2">
+        <figure data-r="img"><div class="walk-gif"><img src="nook/anim-find.webp?v=1" alt="Filtering for Wi-Fi and outlets, opening a café and checking when it’s quieter" loading="lazy"></div><figcaption><b>Finding a café</b>Filter, open a café, check when it’s quieter.</figcaption></figure>
+        <figure data-r="img" style="--d:120ms"><div class="walk-gif"><img src="nook/anim-share.webp?v=1" alt="Sharing an update in two steps and earning +10 points" loading="lazy"></div><figcaption><b>Sharing an update</b>Two steps, then +10 points.</figcaption></figure>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px"><a class="btn" href="https://siakashyap06.github.io/little-space/" target="_blank" rel="noopener">Try the MVP <span class="arr">↗</span></a></div>
+      <p class="cap" style="margin-top:4px">Crowd levels and reports are sample data saved on your phone.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">08</span> Outcome</span>
+    <div data-r class="prose">
+      <h2>Trust is the real feature</h2>
+      <p>Testing kept coming back to one question: does the crowd status feel trustworthy enough to decide where to go? Showing the evidence behind every status, and giving people a reason to share, mattered more than visual polish.</p>
+      <p>Next, I’d like to add more filters and scale Nook beyond the Lower East Side to all of New York City.</p>
+    </div>
+  </section>
+
   <a class="next" href="#interaction-design"><div><span class="label">Next area</span><h2>Interaction &amp; Experience Design</h2></div><span class="btn ghost">View <span class="arr">↗</span></span></a>
 </main>
 
@@ -1958,6 +2146,10 @@ button:hover{
     <a class="frow" href="#cool-orbit">
       <div class="fcard" data-flip="y"><img src="cover-coolorbit.jpg" alt="Cool Orbit cover" loading="lazy"></div>
       <div class="ftext"><span class="label"><span class="num">03</span> Product Design · Data Visualization · AI Agents</span><h2>Cool Orbit</h2><p>A dashboard for an AI agent that finds materials to keep orbital data centers cool. Made at the ScienceClaw hackathon at the MIT Media Lab.</p><span class="btn ghost">View project <span class="arr">↗</span></span></div>
+    </a>
+    <a class="frow rev" href="#nook">
+      <div class="fcard" data-flip="y"><img src="cover-nook.jpg?v=5" alt="Nook cover" loading="lazy"></div>
+      <div class="ftext"><span class="label"><span class="num">04</span> Product Design · UI/UX · Mobile App</span><h2>Nook</h2><p>A café app that shows how busy a place is right now, designed across three versions and built as a working mobile MVP.</p><span class="btn ghost">View project <span class="arr">↗</span></span></div>
     </a>
   </div>
   <a class="next" href="#interaction-design"><div><span class="label">Next area</span><h2>Interaction &amp; Experience Design</h2></div><span class="btn ghost">View <span class="arr">↗</span></span></a>
