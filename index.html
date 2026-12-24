@@ -2258,50 +2258,59 @@ button:hover{
 
 <!-- ================= THE ACCOUNTABILITY MAP ================= -->
 <main class="view wrap" id="v-accountability-map" data-view="accountability-map" hidden>
+  <style>
+    .am-3{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+    .am-cmp div{grid-template-columns:150px minmax(0,1fr) 28px minmax(0,1.2fr)!important}
+    .am-split{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+    .am-phone{border:11px solid #141416;border-radius:46px;overflow:hidden;background:#fff;box-shadow:0 40px 70px -35px rgba(40,25,15,.55)}
+    .am-phone video{display:block;width:100%;height:auto}
+    .am-mac{margin:0}
+    .am-mac img{display:block;width:100%;height:auto}
+    .am-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.4vw,28px)}
+    .am-3d{position:relative;aspect-ratio:16/10}
+    .am-3d img,.am-3d iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+    .am-3d button{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);cursor:pointer;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+    @media(max-width:720px){
+      .am-3,.am-duo{grid-template-columns:1fr!important}
+      .am-cmp div{grid-template-columns:1fr!important}.am-cmp span:last-child{grid-column:1!important}.am-cmp i{display:none}
+      .am-split{grid-template-columns:1fr}.am-phone{max-width:300px;margin-inline:auto}
+    }
+  </style>
   <section class="cs-top">
     <a class="back" href="#interaction-design">← Interaction &amp; Experience Design</a>
-    <span class="label">Speculative design · Interaction design</span>
+    <span class="label">Speculative design · New York, 2035</span>
     <h1 class="cs-title">The Accountability Map</h1>
-    <p class="cs-sub">NYC, 2035. When a woman feels unsafe, the person in charge of that space has to answer for it.</p>
-    <div class="tldr">
-      <div><span class="label">The idea</span><p>Today, staying safe is treated as her job. This speculative world moves that responsibility to whoever owns the space.</p></div>
-      <div><span class="label">What I made</span><p><strong>Three connected pieces</strong></p><p>A text-based safety helper, the station owner's console, and a 3D walkthrough of the world.</p></div>
-      <div><span class="label">The question</span><p>What happens when safety becomes someone else's job, and they can game it?</p></div>
-    </div>
+    <p class="cs-sub">When a woman feels unsafe, the person in charge of that space has to answer for it.</p>
     <div class="facts">
       <div><span class="label">Role</span><p>Solo project</p></div>
-      <div><span class="label">Built with</span><p>React · JavaScript · Three.js · GitHub Pages</p></div>
-      <div><span class="label">Discipline</span><p>Speculative Design · Interaction Design</p></div>
+      <div><span class="label">What I made</span><p>A text-based safety helper, an owner console, a 3D world</p></div>
+      <div><span class="label">Built with</span><p>React · JavaScript · Three.js</p></div>
       <div><span class="label">Year</span><p>2026</p></div>
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:22px">
       <a class="btn" href="https://siakashyap06.github.io/safely/" target="_blank" rel="noopener">Try Safely <span class="arr">↗</span></a>
       <a class="btn ghost" href="https://siakashyap06.github.io/accountability-console/#live" target="_blank" rel="noopener">Owner Console <span class="arr">↗</span></a>
-      <a class="btn ghost" href="https://siakashyap06.github.io/accountability-map/" target="_blank" rel="noopener">3D walkthrough <span class="arr">↗</span></a>
+      <a class="btn ghost" href="https://siakashyap06.github.io/accountability-map/" target="_blank" rel="noopener">3D world <span class="arr">↗</span></a>
     </div>
   </section>
 
-  <figure class="media" data-r="img" style="margin:0"><img src="accmap/am-passage.jpg" alt="3D walkthrough: a screen in the L transfer passage shows it as a reported hotspot with 54 reports in 30 nights"></figure>
+  <figure class="am-mac" data-r="img"><img src="accmap/am-hero.webp" alt="The Owner Console on a laptop showing a live report on the station map, next to Safely on a phone where the rider has asked for help"></figure>
 
   <section class="block">
-    <span class="label"><span class="num">01</span> Today</span>
+    <span class="label"><span class="num">01</span> The problem</span>
     <div data-r class="prose wide">
       <h2>Right now, staying safe is treated as her job.</h2>
-      <div class="stats am-3">
-        <div><b>77%</b><span>of women under 40 were followed in the past year in a way that made them feel unsafe</span></div>
-        <div><b>63%</b><span>of people surveyed had been sexually harassed on the NYC subway</span></div>
-        <div><b>She adapts.</b><span>She changes her route, her clothes, her timing. The space where it happened never changes.</span></div>
-      </div>
+      <p>77% of women under 40 were followed in the past year in a way that made them feel unsafe. 63% of people surveyed had been sexually harassed on the NYC subway. So she adapts: her route, her clothes, her timing. The space where it happened never changes, and whoever runs it never has to answer for it.</p>
+      <p class="statement">What if the person in charge of a space had to answer for what happens in it?</p>
       <p class="cap">Sources: ILR School, Cornell × Hollaback! street harassment survey; Manhattan Borough President, “Hidden in Plain Sight” subway survey.</p>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">02</span> The world · New York, 2035</span>
+    <span class="label"><span class="num">02</span> The world · 2035</span>
     <div data-r class="prose wide">
       <h2>Every station, street, bar and building has a named owner.</h2>
       <p>When someone feels unsafe there, it goes straight to that owner and onto their public record. They have to respond.</p>
-      <style>.am-3{grid-template-columns:repeat(3,minmax(0,1fr))!important}@media(max-width:720px){.am-3{grid-template-columns:1fr!important}}.am-cmp div{grid-template-columns:150px minmax(0,1fr) 28px minmax(0,1.2fr)!important}@media(max-width:720px){.am-cmp div{grid-template-columns:1fr!important}.am-cmp span:last-child{grid-column:1!important}}</style>
       <div class="decisions am-cmp">
         <div><b>Who carries safety</b><span>Her: routes, clothes, timing</span><i>→</i><span>The owner of the space</span></div>
         <div><b>How she reports</b><span>Police, or nothing at all</span><i>→</i><span>Three taps, anonymous</span></div>
@@ -2311,86 +2320,80 @@ button:hover{
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">03</span> The system</span>
-    <div data-r class="prose wide">
-      <h2>Three parts, one network</h2>
-      <div class="ia am-3">
-        <div><b>Safely</b><span>For her. A number she texts, 7233. She sends “SOS” or “hi” and taps answers instead of typing. Works in iMessage and WhatsApp, and she stays anonymous.</span></div>
-        <div><b>Safely for iMessage</b><span>For her. A Messages extension, so she can report without leaving a chat and drop a live card into the conversation with a friend.</span></div>
-        <div><b>Owner Console</b><span>For the owner. The station manager's screen: a live station map with one action console, plus a data view of the night.</span></div>
-      </div>
-      <div class="flow" style="margin-top:22px"><span>She reports</span><i>→</i><span>Red dot on the owner's map</span><i>→</i><span>Staff or police sent</span><i>→</i><span>She gets a follow-up</span><i>→</i><span>Public record</span></div>
-    </div>
-  </section>
-
-  <section class="block">
-    <span class="label"><span class="num">04</span> Safely</span>
+    <span class="label"><span class="num">03</span> For her · Safely</span>
     <div class="prose wide">
-      <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px);max-width:720px" data-r="img">
-        <img src="accmap/am-safely-start.jpg" alt="Safely chat opening screen with SOS and hi buttons and a note that messages are anonymous" loading="lazy" style="width:100%;border-radius:14px">
-        <img src="accmap/am-safely-sos.jpg" alt="After tapping SOS, Safely offers: send help staff only, send help plus police, or tell what happened" loading="lazy" style="width:100%;border-radius:14px">
+      <div class="am-split">
+        <div class="am-phone" data-r="phone"><video src="accmap/safely-flow.mp4" poster="accmap/safely-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of Safely: the rider texts SOS, taps Send help staff only, sees staff on the way, then taps I'm safe now"></video></div>
+        <div data-r>
+          <h2>Help in three taps, without a scene</h2>
+          <ol class="steps">
+            <li><span><b>A text, not an app</b>She texts 7233 from iMessage or WhatsApp. Nothing to download in the moment she needs it.</span></li>
+            <li><span><b>Tap, don’t type</b>“SOS” finds where she is and gives her answers to tap.</span></li>
+            <li><span><b>She decides on police</b>“Staff only” comes first. Bringing in police is her choice.</span></li>
+            <li><span><b>Anonymous both ways</b>The station never sees her name or number. Safely relays every message.</span></li>
+            <li><span><b>It ends with her</b>“I’m safe now” is what puts the night on the station’s public record.</span></li>
+          </ol>
+        </div>
       </div>
-      <p class="cap">She taps instead of typing, and chooses whether police get involved. The place she reports never sees her name or number.</p>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">05</span> Owner Console</span>
+    <span class="label"><span class="num">04</span> For the owner · Owner Console</span>
     <div class="prose wide">
-      <div class="media" data-r="img"><img src="accmap/am-console-live.jpg" alt="Owner Console live view: station map with two red incidents and an action panel to send help, alert police or contact the rider" loading="lazy"></div>
-      <p class="cap">Live monitoring: each report is a red dot on the station map, sorted by priority, with one clear next action and a timer for how long she has been waiting.</p>
-      <div class="media" data-r="img" style="margin-top:18px"><img src="accmap/am-console-acc.jpg" alt="Owner Console accountability view summarising 30 nights of incidents and response times" loading="lazy"></div>
-      <p class="cap">Accountability: the station's last 30 nights, response times against a five-minute standard, and reports that were never resolved.</p>
-    </div>
-  </section>
-
-  <section class="block">
-    <span class="label"><span class="num">06</span> The twist</span>
-    <div data-r class="prose wide">
-      <p class="statement big">He can’t silence one woman, so he silences everyone.</p>
-      <p>Reports are anonymous, so the manager can never find out who reported. Instead he hits “Pause reporting, for maintenance.” His station shows as safe on the map. It isn’t.</p>
-      <div class="media" data-r="img"><img src="accmap/am-platform.jpg" alt="3D platform view: the board shows the help response time and a notice that reporting has been paused" loading="lazy"></div>
-    </div>
-  </section>
-
-  <section class="block">
-    <span class="label"><span class="num">07</span> Who it’s for</span>
-    <div data-r class="prose wide">
-      <h2>Three people, three sides of the system</h2>
-      <div class="ia am-3">
-        <div><b>The rider</b><span>Lena, 23. Nursing student, takes the L home after late shifts. Needs one-tap SOS, anonymity and control over police.</span></div>
-        <div><b>The owner</b><span>Daniel, 46. Station manager at 14 St–Union Sq, with two of five staff posts filled. Needs to know what to act on first and who's free to send.</span></div>
-        <div><b>The auditor</b><span>Renee, 38. Independent safety auditor watching 40 stations. Needs flags when reports go unanswered or suddenly stop.</span></div>
+      <div data-r>
+        <h2>“Tell me what matters most right now.”</h2>
+        <p>Designed for a station manager with two of five staff posts filled.</p>
+      </div>
+      <figure class="am-mac" data-r="img"><img src="accmap/mac-live.webp" alt="Owner Console live view: the station map with two red reports, and a panel with the waiting time and a Send help button" loading="lazy"></figure>
+      <ol class="steps" data-r>
+        <li><span><b>One report, one next action</b>Reports are sorted by priority. The panel shows one at a time, with Send help first.</span></li>
+        <li><span><b>Her wait is the biggest number on screen</b>A red timer counts how long she has been waiting for help.</span></li>
+        <li><span><b>Help is already picked</b>The nearest free staff member and how far away they are, so sending takes one click.</span></li>
+      </ol>
+      <div class="am-duo" data-r="img" style="margin-top:clamp(24px,4vw,48px)">
+        <figure class="am-mac"><img src="accmap/mac-acc.webp" alt="Accountability view: 30 nights of reports, response times against a five-minute standard" loading="lazy"><figcaption class="cap"><b>Closed isn’t the same as safe.</b> The record counts riders who confirmed they were safe, not reports the station closed.</figcaption></figure>
+        <figure class="am-mac"><img src="accmap/mac-patterns.webp" alt="Patterns view: reports by location and by hour of the night" loading="lazy"><figcaption class="cap"><b>Patterns over single nights.</b> Where and when reports cluster, so the fix goes where it’s needed.</figcaption></figure>
       </div>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">08</span> Lena’s night</span>
-    <div data-r class="prose wide">
-      <h2>Followed to safe in two minutes</h2>
-      <ol class="steps">
-        <li><span><b>1:40 AM</b>A man follows her up the stairs out of 14 St–Union Sq.</span></li>
-        <li><span><b>1:40</b>She texts “SOS” to Safely and taps “Send help: staff only”.</span></li>
-        <li><span><b>1:41</b>A red dot appears on Daniel's map. He sends J. Reyes, the nearest free staff member.</span></li>
-        <li><span><b>1:42</b>Staff reach her. Safely asks, “Are you safe now?” She answers yes.</span></li>
-        <li><span><b>After</b>The report and the two-minute response go on the station's public record.</span></li>
+    <span class="label"><span class="num">05</span> Inside the world</span>
+    <div class="prose wide">
+      <div data-r>
+        <h2>Accountability you can see from the platform</h2>
+        <p>A 3D walk from the street down to the platform at 14 St–Union Sq.</p>
+      </div>
+      <div class="media am-3d" data-r="img">
+        <img src="accmap/am-street.jpg" alt="Street entrance of the station in the 3D walkthrough" loading="lazy">
+        <button class="btn" type="button" onclick="var m=this.parentNode;m.innerHTML='<iframe src=&quot;https://siakashyap06.github.io/accountability-map/&quot; title=&quot;The Accountability Map 3D walkthrough&quot; allow=&quot;fullscreen&quot; loading=&quot;lazy&quot;></iframe>';">Enter the station <span class="arr">→</span></button>
+      </div>
+      <div class="ia am-3" data-r style="margin-top:18px">
+        <div><b>At the entrance</b><span>The station’s record is posted before you go down.</span></div>
+        <div><b>In the passage</b><span>The most reported spot is marked where it happens.</span></div>
+        <div><b>On the platform</b><span>Response times sit next to train times.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">06</span> The second-order effect</span>
+    <div class="prose wide">
+      <div data-r>
+        <p class="statement big">He can’t silence one woman, so he silences everyone.</p>
+        <p>Reports are anonymous, so the manager can never find out who reported. Instead he pauses reporting “for maintenance,” and his station shows as safe. It isn’t.</p>
+      </div>
+      <figure class="am-mac" data-r="img"><img src="accmap/mac-pause.webp" alt="Owner Console dialog: Pause rider reporting, with a required reason and a warning that every minute is published" loading="lazy"></figure>
+      <ol class="steps" data-r>
+        <li><span><b>Pausing is possible, never free</b>He has to pick a reason, which is recorded for audit.</span></li>
+        <li><span><b>Silence shows up too</b>Every paused minute is published on the public map. More than 15 minutes in a month triggers a Transit Safety Board audit.</span></li>
       </ol>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">09</span> Walking through the world</span>
-    <div class="prose wide">
-      <div class="media" data-r="img"><img src="accmap/am-street.jpg" alt="Street entrance with the station's public record posted beside the stairs" ></div>
-      <p class="cap">Street: the station's record is posted at the entrance.</p>
-      <div class="media" data-r="img" style="margin-top:18px"><img src="accmap/am-mezz.jpg" alt="Mezzanine with the live queue screen hanging over fare control" loading="lazy"></div>
-      <p class="cap">Mezzanine: the live queue hangs over fare control. The walkthrough is built in Three.js and moves from the street down to the platform.</p>
-    </div>
-  </section>
-
-  <section class="block">
-    <span class="label"><span class="num">10</span> The question it leaves</span>
+    <span class="label"><span class="num">07</span> The question it leaves</span>
     <div data-r class="prose wide">
       <p class="statement big">What happens when safety becomes someone else’s job, and they can game it?</p>
     </div>
@@ -2398,6 +2401,7 @@ button:hover{
 
   <a class="next" href="#creative-coding"><div><span class="label">Next area</span><h2>Creative Coding</h2></div><span class="btn ghost">View <span class="arr">↗</span></span></a>
 </main>
+
 
 <footer class="foot"><span>© 2026 Sia Kashyap</span></footer>
 
