@@ -757,7 +757,33 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin-top:18px}
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">03</span> Thinking a step further</span>
+    <span class="label"><span class="num">03</span> What already exists</span>
+    <div data-r class="prose wide">
+      <h2>Every app covered one slice</h2>
+      <p style="max-width:66ch">I compared Apple Health, Headspace and Reflectly across 15 parameters. Each was strong in one area of wellbeing and missing the others, and none of the three connected users to a real professional.</p>
+      <div class="comp">
+        <div class="comp-card">
+          <h3>Apple Health</h3><span class="tag">Physical &amp; lifestyle</span>
+          <div><span class="label">Strengths</span><ul><li>Detailed activity, steps and heart rate</li><li>Tracks sleep patterns</li><li>Recommendations from health data</li></ul></div>
+          <div><span class="label">Gaps</span><ul><li>No mental health support</li><li>No connection to experts</li></ul></div>
+        </div>
+        <div class="comp-card">
+          <h3>Headspace</h3><span class="tag">Mental &amp; mindfulness</span>
+          <div><span class="label">Strengths</span><ul><li>Strong mindfulness and stress support</li><li>Sleep stories and audio</li><li>Guided suggestions</li></ul></div>
+          <div><span class="label">Gaps</span><ul><li>Only basic movement tracking</li><li>Guided support, not therapy</li></ul></div>
+        </div>
+        <div class="comp-card">
+          <h3>Reflectly</h3><span class="tag">Emotional &amp; journaling</span>
+          <div><span class="label">Strengths</span><ul><li>Emotion-focused reflection</li><li>AI that responds to journal entries</li></ul></div>
+          <div><span class="label">Gaps</span><ul><li>No fitness or sleep support</li><li>No connection to experts</li></ul></div>
+        </div>
+      </div>
+      <div class="opp"><span class="label">Opportunity for Orivé</span><p>Connect body, mind and real expert support in one place, without adding more friction. The missing path to a professional became Orivé’s booking flow.</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">04</span> Thinking a step further</span>
     <div data-r class="prose wide">
       <h2>One app for everything can become one more overwhelming app.</h2>
       <p style="max-width:66ch">So the real design work was deciding what deserves attention. Three rules came out of that:</p>
@@ -770,7 +796,78 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin-top:18px}
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">04</span> Process</span>
+    <span class="label"><span class="num">05</span> Synthesis</span>
+    <div><div data-r class="prose" style="margin-bottom:18px"><h2>What the research was really saying</h2><p>Five patterns, and one thread through all of them: wellness felt like another job.</p></div>
+    <div class="cards">
+      <div data-r><h3>Too much effort</h3><p>8 of 14 survey respondents found health apps too complicated or too much work. Interviewees described constant tracking, frequent notifications and paywalls as making wellness feel like another responsibility.</p></div>
+      <div data-r style="--d:90ms"><h3>The consistency gap</h3><p>10 of 15 respondents named time management or sleep as their biggest challenge. Across interviews, stress consistently came up as the main reason healthy routines broke down.</p></div>
+      <div data-r><h3>A gap between tracking and needs</h3><p>10 of 12 respondents mostly used step counting or nutrition tracking, yet 10 of 15 chose habit tracking or journaling as the most useful feature. What people track today is not what they want support with.</p></div>
+      <div data-r style="--d:90ms"><h3>Fragmented experiences</h3><p>Several interviewees juggled two or more health apps. Most wanted one unified experience, as long as it stayed simple to navigate; one preferred separate tools.</p></div>
+      <div data-r><h3>Conditional trust in AI</h3><p>Only 3 of 15 respondents chose AI support as the most useful feature. In interviews, openness to AI guidance depended on accuracy, reliability and data privacy.</p></div>
+    </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">06</span> Who I designed for</span>
+    <div class="prose wide"><p style="max-width:66ch">Based on interviews and survey findings, I developed a research-informed persona representing students who value their wellbeing but struggle to maintain consistent routines alongside academic and personal responsibilities.</p><div class="persona" data-r>
+      <div class="p-id"><span class="p-avatar" aria-hidden="true">AK</span><h3>Aanya Kapoor</h3><p>College Student · Balancing academics, social life, and wellbeing</p></div>
+      <div class="p-body">
+        <p class="p-quote">“I want to be healthier, but I can’t stay consistent.”</p>
+        <div><span class="label">Core goal</span><p>Maintain a healthier lifestyle without adding another demanding routine.</p></div>
+        <div><span class="label">About</span><p>Aanya wants to prioritize her wellbeing, but academic pressure and changing schedules often disrupt her habits. Existing wellness apps require more time and consistency than she can realistically maintain.</p></div>
+        <div class="two" style="gap:20px">
+          <div><span class="label">Needs</span><ul><li>A unified view of her overall wellbeing</li><li>Flexible tracking that adapts to changing routines</li><li>Encouragement without pressure or guilt</li></ul></div>
+          <div><span class="label">Pain points</span><ul><li>Managing multiple disconnected wellness apps</li><li>Repetitive and time-consuming manual tracking</li><li>Losing motivation after missing a few days</li></ul></div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">07</span> Key decisions</span>
+    <div data-r class="prose wide">
+      <h2>Research shaped four key decisions</h2>
+      <p style="max-width:66ch">Each decision traces back to a research finding and to the three rules: one next step, start small, people when AI isn’t enough.</p>
+      <div class="kd">
+        <article data-r class="kd-item">
+          <div class="kd-copy">
+            <span class="num">01</span><h3>One question at a time</h3>
+            <div><span class="label">Research</span><p>8 of 14 survey respondents found health apps too complicated or too much work, and 5 of 14 felt they lacked personalization. Journey mapping flagged long onboarding questionnaires as a likely point of drop-off.</p></div>
+            <div><span class="label">Design decision</span><p>Split the eight-question assessment into individual steps, using progressive disclosure, visible progress and optional skipping to reduce cognitive load while still collecting the preferences that personalize the plan.</p></div>
+          </div>
+          <div class="kd-phone"><div class="iphone"><img src="orive/f-goal.webp" alt="Assessment question: What is your primary wellness goal?" loading="lazy"></div></div>
+        </article>
+        <article data-r class="kd-item">
+          <div class="kd-copy">
+            <span class="num">02</span><h3>Earning trust with health data</h3>
+            <div><span class="label">Research</span><p>Interviewees were cautious about AI-driven health guidance, with trust depending on accuracy, reliability and privacy. Several raised data privacy concerns on their own.</p></div>
+            <div><span class="label">Design decision</span><p>Made sensitive health questions optional, so users can skip them without interrupting onboarding, and kept AI guidance clearly separate from support from real experts.</p></div>
+          </div>
+          <div class="kd-phone"><div class="iphone"><img src="orive/f-concerns.webp" alt="Assessment step asking users to describe their health concerns" loading="lazy"></div></div>
+        </article>
+        <article data-r class="kd-item">
+          <div class="kd-copy">
+            <span class="num">03</span><h3>Start small</h3>
+            <div><span class="label">Research</span><p>11 of 16 respondents described their lifestyle as “somewhere in the middle”, and interviews showed how stress and changing schedules disrupted consistency.</p></div>
+            <div><span class="label">Design decision</span><p>Prioritized a short, manageable daily task list on the home screen, next to the workout streak, so building habits feels approachable rather than overwhelming.</p></div>
+          </div>
+          <div class="kd-phone"><div class="iphone"><img src="orive/f-home.webp" alt="Home screen with a short to-do list" loading="lazy"></div></div>
+        </article>
+        <article data-r class="kd-item">
+          <div class="kd-copy">
+            <span class="num">04</span><h3>Check-ins in seconds</h3>
+            <div><span class="label">Research</span><p>Participants were interested in personal journaling, chosen as most useful by 5 of 15 respondents, but described repetitive manual tracking as a barrier to staying consistent.</p></div>
+            <div><span class="label">Design decision</span><p>Made the daily mood check-in visual and tap-based, so users can log how they feel in seconds, with journaling still available in Logs when they want to write more.</p></div>
+          </div>
+          <div class="kd-phone"><div class="iphone"><img src="orive-mood.webp" alt="Daily mood check-in with emoji options" loading="lazy"></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">08</span> Process</span>
     <div class="prose wide">
       <h2 data-r>From interviews to a tested app</h2>
       <div class="proc" data-r="img">
@@ -783,40 +880,196 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin-top:18px}
     </div>
   </section>
 
+  <section class="block ia-sec">
+    <span class="label"><span class="num">09</span> Information architecture<br>&amp; flows</span>
+    <div data-r class="prose wide">
+      <h2>One place for every part of wellbeing</h2>
+      <p style="max-width:66ch">I organized 41 features into eight groups through card sorting, then consolidated them into five navigation destinations. Usability testing informed the shift from four to five tabs, creating clearer separation between daily tracking, wellness resources, and personalized guidance.</p>
+      <ol class="ia-steps" aria-label="How the structure evolved">
+        <li><b>41</b><span>Features</span></li>
+        <li><b>8</b><span>Groups</span></li>
+        <li><b>4</b><span>Initial tabs</span></li>
+        <li><b>5</b><span>Final tabs</span></li>
+      </ol>
+      <span class="label" style="margin-top:14px">From card sort to navigation</span>
+      <div class="ia-map">
+        <div class="ia-row head"><span class="label">Card-sort groups</span><span></span><span class="label">Destination</span></div>
+        <div data-r class="ia-row"><div class="ia-from"><span>Home</span><span>Habits</span><span>Progress</span></div><div class="ia-link" aria-hidden="true"></div><div class="ia-to">Home</div></div>
+        <div data-r class="ia-row"><div class="ia-from"><span>Fitness</span><span>Mental Wellness</span><span>Support</span></div><div class="ia-link" aria-hidden="true"></div><div class="ia-to">Categories</div></div>
+        <div data-r class="ia-row"><div class="ia-from"><span>AI Coach</span></div><div class="ia-link" aria-hidden="true"></div><div class="ia-to">My AI</div></div>
+        <div data-r class="ia-row"><div class="ia-from"><span class="re">Daily tracking features</span></div><div class="ia-link" aria-hidden="true"></div><div class="ia-to">Logs<small>Reassigned from Fitness and Mental Wellness</small></div></div>
+        <div data-r class="ia-row"><div class="ia-from"><span>Onboarding</span></div><div class="ia-link" aria-hidden="true"></div><div class="ia-to">Onboarding flow<small>Outside the tab bar</small></div></div>
+      </div>
+      <span class="label" style="margin-top:14px">Final navigation</span>
+      <div class="ia">
+        <div><b>Home</b><span>Daily overview · Goals · Progress</span></div>
+        <div><b>Categories</b><span>Fitness · Mental Wellness · Consultations</span></div>
+        <div><b>My AI</b><span>Personalized guidance · Suggested prompts</span></div>
+        <div><b>Logs</b><span>Mood · Sleep · Nutrition · Activity · Journal</span></div>
+        <div><b>Profile</b><span>Goals · Preferences · Privacy</span></div>
+      </div>
+      <span class="label" style="margin-top:14px">Core onboarding flow</span>
+      <div class="ia-flow"><div class="flow"><span>Sign Up</span><i>→</i><span>Health Assessment</span><i>→</i><span>Goal Selection</span><i>→</i><span>Personalized Wellness Plan</span><i>→</i><span>Home</span></div></div>
+      <p class="ia-note"><span class="label">Design note</span>Card sorting helped establish the app’s initial structure, while usability testing revealed the need for clearer separation between everyday tracking, wellness resources, and personalized guidance. These findings informed the shift from four to five navigation tabs.</p>
+    </div>
+  </section>
+
   <section class="block">
-    <span class="label"><span class="num">05</span> What testing changed</span>
+    <span class="label"><span class="num">10</span> Sketching</span>
     <div class="prose wide">
-      <h2 data-r>Watching where people hesitated</h2>
-      <div class="changes">
-        <article class="change-item">
-          <div class="ba2"><figure><div class="iphone"><img src="orive/st-home.webp" alt="Before: dense home with six cards" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="orive/f-home.webp" alt="After: focused home" loading="lazy"></div><figcaption>After</figcaption></figure></div>
-          <div class="change-copy"><span class="num">01</span><h3>A calmer Home</h3><p>Six cards became three: streak, today’s activity and a short to-do list.</p><p class="why"><b>Why</b> Testers weren’t sure what to look at first.</p></div>
-        </article>
-        <article class="change-item">
-          <div class="ba2"><figure><div class="iphone"><img src="orive/st-ai.webp" alt="Before: AI chat inside categories" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="orive/f-ai.webp" alt="After: My AI tab with suggested prompts" loading="lazy"></div><figcaption>After</figcaption></figure></div>
-          <div class="change-copy"><span class="num">02</span><h3>AI gets its own tab</h3><p>A hidden “AI mode” toggle became My AI, opening with suggested prompts.</p><p class="why"><b>Why</b> Testers missed the toggle and couldn’t tell AI from an expert.</p></div>
-        </article>
-        <article class="change-item">
-          <div class="ba2"><figure><div class="iphone"><img src="orive/st-profile.webp" alt="Before: consultant profile with a connect button" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="orive/f-consult.webp" alt="After: profile with appointment dates" loading="lazy"></div><figcaption>After</figcaption></figure></div>
-          <div class="change-copy"><span class="num">03</span><h3>From “Connect” to booking</h3><p>One Connect button became dates, a time picker and a confirmation.</p><p class="why"><b>Why</b> Testers didn’t know what “Connect” would do.</p></div>
-        </article>
+      <h2>Starting on paper</h2>
+      <p style="max-width:66ch">Before opening Figma, I sketched the core flows by hand on iPhone templates: splash and onboarding, sign-up, the health assessment, home and explore, workouts and sleep tracking. Paper let me try layouts quickly before committing to any of them.</p>
+      <div class="sketch-photos" data-r="img">
+        <figure><img src="orive/sketch-1.webp" alt="Sketches: splash and onboarding" loading="lazy"><figcaption>Splash &amp; onboarding</figcaption></figure>
+        <figure><img src="orive/sketch-2.webp" alt="Sketches: sign up, verification and password" loading="lazy"><figcaption>Sign up</figcaption></figure>
+        <figure><img src="orive/sketch-3.webp" alt="Sketches: all set, log in and health assessment" loading="lazy"><figcaption>Health assessment</figcaption></figure>
+        <figure><img src="orive/sketch-4.webp" alt="Sketches: assessment steps and preparing your plan" loading="lazy"><figcaption>Building your plan</figcaption></figure>
+        <figure><img src="orive/sketch-5.webp" alt="Sketches: health report, home and explore" loading="lazy"><figcaption>Home &amp; explore</figcaption></figure>
+        <figure><img src="orive/sketch-6.webp" alt="Sketches: workout categories and cardio list" loading="lazy"><figcaption>Workouts</figcaption></figure>
       </div>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">06</span> Visual system</span>
+    <span class="label"><span class="num">11</span> Lo-fi wireframes</span>
     <div class="prose wide">
-      <h2 data-r>Calm and personal, not clinical</h2>
-      <p style="max-width:66ch" data-r>I tested five palettes. Testers called the first green version clinical, so the deep maroon from the dusty rose board became Orivé’s colour, set in IBM Plex Sans.</p>
-      <div class="strip mood" data-r="img">
-        <figure><img src="orive/mood-1.webp" alt="Sage and emerald palette" loading="lazy"><figcaption>Sage + emerald</figcaption></figure>
-        <figure><img src="orive/mood-2.webp" alt="Periwinkle and mint palette" loading="lazy"><figcaption>Periwinkle + mint</figcaption></figure>
-        <figure><img src="orive/mood-3.webp" alt="Dusty rose and sand palette" loading="lazy"><figcaption>Dusty rose + sand · chosen</figcaption></figure>
-        <figure><img src="orive/mood-4.webp" alt="Forest and light green palette" loading="lazy"><figcaption>Forest + light green</figcaption></figure>
-        <figure><img src="orive/mood-5.webp" alt="Dark and light blue palette" loading="lazy"><figcaption>Dark + light blue</figcaption></figure>
+      <h2>Blocking out the structure</h2>
+      <p style="max-width:66ch">In grayscale wireframes I mapped the whole app before thinking about visuals. This first structure had four tabs (Home, Explore, Track and Profile) and centred Home on a single wellness score.</p>
+      <div class="phone-row c6" data-r="img">
+        <figure><div class="iphone"><img src="orive/lofi-splash.webp" alt="Lo-fi splash screen" loading="lazy"></div><figcaption>Splash</figcaption></figure>
+        <figure><div class="iphone"><img src="orive/lofi-onboarding.webp" alt="Lo-fi onboarding screen" loading="lazy"></div><figcaption>Onboarding</figcaption></figure>
+        <figure><div class="iphone"><img src="orive/lofi-home.webp" alt="Lo-fi home with a wellness score" loading="lazy"></div><figcaption>Home</figcaption></figure>
+        <figure><div class="iphone"><img src="orive/lofi-explore.webp" alt="Lo-fi explore screen" loading="lazy"></div><figcaption>Explore</figcaption></figure>
+        <figure><div class="iphone"><img src="orive/lofi-track.webp" alt="Lo-fi tracking dashboard" loading="lazy"></div><figcaption>Track</figcaption></figure>
+        <figure><div class="iphone"><img src="orive/lofi-profile.webp" alt="Lo-fi profile screen" loading="lazy"></div><figcaption>Profile</figcaption></figure>
       </div>
-      <div class="sys" data-r style="margin-top:22px">
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">12</span> Visual direction</span>
+    <div class="prose wide">
+      <h2>Finding a calm, personal look</h2>
+      <p style="max-width:66ch">I wanted Orivé to feel calm and personal rather than clinical. I built moodboards for five palettes and explored typefaces including DM Sans, Asta Sans and IBM Plex Sans. Orivé’s deep maroon grew out of the dusty rose palette.</p>
+      <div class="strip mood" data-r="img">
+        <figure><img src="orive/mood-1.webp" alt="Sage and emerald palette with inspiration images" loading="lazy"><figcaption>Sage + emerald</figcaption></figure>
+        <figure><img src="orive/mood-2.webp" alt="Periwinkle and mint palette with inspiration images" loading="lazy"><figcaption>Periwinkle + mint</figcaption></figure>
+        <figure><img src="orive/mood-3.webp" alt="Dusty rose and sand palette with inspiration images" loading="lazy"><figcaption>Dusty rose + sand</figcaption></figure>
+        <figure><img src="orive/mood-4.webp" alt="Forest and light green palette with inspiration images" loading="lazy"><figcaption>Forest + light green</figcaption></figure>
+        <figure><img src="orive/mood-5.webp" alt="Dark and light blue palette with inspiration images" loading="lazy"><figcaption>Dark + light blue</figcaption></figure>
+      </div>
+      <h3 class="sub">Colour and type tests</h3>
+      <p style="max-width:66ch">To compare options fairly, I rebuilt the same three screens in each typeface and colour pairing.</p>
+      <div class="tests">
+        <div class="test-row" data-r="img"><div class="test-label"><b>DM Sans</b><span>Forest green</span></div><div class="phone-row c3"><div class="iphone"><img src="orive/ct-dmsans-cat.webp" alt="DM Sans test: categories" loading="lazy"></div><div class="iphone"><img src="orive/ct-dmsans-profile.webp" alt="DM Sans test: expert profile" loading="lazy"></div><div class="iphone"><img src="orive/ct-dmsans-home.webp" alt="DM Sans test: home" loading="lazy"></div></div></div>
+        <div class="test-row chosen" data-r="img"><div class="test-label"><b>IBM Plex Sans</b><span>Deep maroon · chosen</span></div><div class="phone-row c3"><div class="iphone"><img src="orive/ct-plex-cat.webp" alt="IBM Plex Sans test: categories" loading="lazy"></div><div class="iphone"><img src="orive/ct-plex-profile.webp" alt="IBM Plex Sans test: expert profile" loading="lazy"></div><div class="iphone"><img src="orive/ct-plex-home.webp" alt="IBM Plex Sans test: home" loading="lazy"></div></div></div>
+        <div class="test-row" data-r="img"><div class="test-label"><b>Asta Sans</b><span>Periwinkle</span></div><div class="phone-row c3"><div class="iphone"><img src="orive/ct-asta-cat.webp" alt="Asta Sans test: categories" loading="lazy"></div><div class="iphone"><img src="orive/ct-asta-profile.webp" alt="Asta Sans test: expert profile" loading="lazy"></div><div class="iphone"><img src="orive/ct-asta-home.webp" alt="Asta Sans test: home" loading="lazy"></div></div></div>
+      </div>
+      <p class="cap">After testers described the first green design as clinical, side-by-side comparisons pointed to IBM Plex Sans with deep maroon, a deeper shade from the dusty rose palette, which became Orivé’s visual identity.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">13</span> Usability testing<br>&amp; iterations</span>
+    <div class="prose wide">
+      <h2>What testing changed</h2>
+      <p style="max-width:66ch">I ran two rounds of remote usability testing with 5 participants each, asking them to complete four core tasks: get set up, find a workout, ask the AI a question and book an expert. Watching where they hesitated led to six key changes.</p>
+
+      <div class="changes">
+        <article class="change-item">
+          <div class="ba2"><figure><div class="iphone"><img src="orive/st-ai.webp" alt="Before: AI chat inside categories" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="orive/f-ai.webp" alt="After: My AI tab with suggested prompts" loading="lazy"></div><figcaption>After</figcaption></figure></div>
+          <div class="change-copy"><span class="num">01</span><h3>AI gets its own tab</h3><p>AI lived inside Categories as an “AI mode” toggle, mixed in with browsing. It is now My AI, a dedicated tab that opens with suggested prompts.</p><p class="why"><b>Why · from testing</b> In testing, users missed the small “AI mode” button and weren’t sure whether they were talking to AI or an expert. A dedicated tab made AI easy to find and kept it clearly separate from human support.</p></div>
+        </article>
+        <article class="change-item">
+          <div class="ba2"><figure><div class="iphone"><img src="orive/st-categories.webp" alt="Before: four-tab navigation" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="orive/f-cat-fitness.webp" alt="After: five-tab navigation" loading="lazy"></div><figcaption>After</figcaption></figure></div>
+          <div class="change-copy"><span class="num">02</span><h3>Four tabs became five</h3><p>Home, Category, Track and Profile became Home, Categories, My AI, Logs and Profile.</p><p class="why"><b>Why · from testing</b> While moving through the app, testers looked for a place to log their day and couldn’t find one under “Track”. A Logs tab and a My AI tab matched what they were looking for.</p></div>
+        </article>
+        <article class="change-item">
+          <div class="ba2"><figure><div class="iphone"><img src="orive/st-home.webp" alt="Before: dense home with six cards" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="orive/f-home.webp" alt="After: focused home" loading="lazy"></div><figcaption>After</figcaption></figure></div>
+          <div class="change-copy"><span class="num">03</span><h3>A calmer Home</h3><p>Six cards (wellness score, steps and miles, goal overview, to-dos and a promo) became three focused blocks: workout streak, today’s activity and a short to-do list.</p><p class="why"><b>Why · from testing</b> Testers found the first Home crowded and weren’t sure what to look at first. Three focused blocks made the daily overview quick to scan.</p></div>
+        </article>
+        <article class="change-item">
+          <div class="ba2"><figure><div class="iphone"><img src="orive/st-categories.webp" alt="Before: pill filters" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="orive/f-cat-mental.webp" alt="After: icon tabs" loading="lazy"></div><figcaption>After</figcaption></figure></div>
+          <div class="change-copy"><span class="num">04</span><h3>Clearer categories</h3><p>Pill filters, a sort menu and a “See all” link became three icon tabs with an underline, and each tab shows all twelve of its categories at once.</p><p class="why"><b>Why · from testing</b> Testers didn’t notice the filters and sort menu. Clear icon tabs made it obvious which area they were in and how to switch.</p></div>
+        </article>
+        <article class="change-item">
+          <div class="ba2"><figure><div class="iphone"><img src="orive/st-profile.webp" alt="Before: consultant profile with a connect button" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="orive/f-consult.webp" alt="After: profile with appointment dates" loading="lazy"></div><figcaption>After</figcaption></figure></div>
+          <div class="change-copy"><span class="num">05</span><h3>From “Connect” to booking</h3><p>A profile with a single Connect button became a profile with available dates, leading to a time picker and a booking confirmation.</p><p class="why"><b>Why · from testing</b> When users tapped “Connect”, they weren’t sure what would happen next. Showing dates and times turned it into a booking flow they could finish.</p></div>
+        </article>
+        <article class="change-item">
+          <div class="ba2"><figure><div class="iphone"><img src="orive/st-consultants.webp" alt="Before: green palette" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="orive/f-experts.webp" alt="After: maroon palette" loading="lazy"></div><figcaption>After</figcaption></figure></div>
+          <div class="change-copy"><span class="num">06</span><h3>A warmer visual system</h3><p>Green with serif accents became deep maroon with warm cream surfaces, set entirely in IBM Plex Sans.</p><p class="why"><b>Why · from testing</b> Testers described the green design as clinical. In side-by-side comparisons, users preferred maroon and IBM Plex Sans as warmer and more personal.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-show">
+    <div class="copy">
+      <span class="label"><span class="num">14</span> Final design</span>
+      <h2>One home for your everyday wellness.</h2>
+      <p>A daily overview brings progress, routines and priorities together without asking users to check multiple parts of the app.</p>
+    </div>
+    <div class="home-phone" data-r="img"><div class="iphone" data-r="phone"><img src="orive/f-home.webp" alt="Orivé home screen with workout streak, daily stats and to-do list" loading="lazy"></div></div>
+  </section>
+
+  <section class="feat">
+    <div class="sticky-comp">
+      <div class="copy"><span class="label">Personalized onboarding</span><h3>Start with what matters to you.</h3><p>A short assessment captures goals, activity, stress, sleep, water, obstacles and motivation, one question at a time, creating a relevant starting point without an overwhelming setup.</p></div>
+      <div class="phones">
+        <div class="iphone" data-r="phone"><img src="orive/f-onb1.webp" alt="Onboarding: Every journey begins with you" loading="lazy"></div>
+        <div class="iphone" data-r="phone" style="--d:100ms"><img src="orive/f-sleep.webp" alt="Assessment question about sleep" loading="lazy"></div>
+        <div class="iphone" data-r="phone"><img src="orive/f-obstacles.webp" alt="Assessment question about obstacles" loading="lazy"></div>
+        <div class="iphone" data-r="phone" style="--d:100ms"><img src="orive-allset.webp" alt="Confirmation screen: You're all set" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feat">
+    <div class="sticky-comp">
+      <div class="copy"><span class="label">Everyday wellness</span><h3>Physical and mental wellbeing, in one place.</h3><p>Workouts, mental health resources and everyday tracking live in the same experience, so moving between parts of wellbeing takes one tap.</p></div>
+      <div class="phones">
+        <div class="iphone" data-r="phone"><img src="orive/f-strength-list.webp" alt="Strength workouts list" loading="lazy"></div>
+        <div class="iphone" data-r="phone" style="--d:100ms"><img src="orive/f-workout.webp" alt="Workout detail" loading="lazy"></div>
+        <div class="iphone" data-r="phone"><img src="orive-logs.webp" alt="Logs screen for daily check-ins" loading="lazy"></div>
+        <div class="iphone" data-r="phone" style="--d:100ms"><img src="orive-mood.webp" alt="Daily mood check-in" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feat">
+    <div class="sticky-comp">
+      <div class="copy"><span class="label">AI + human support</span><h3>Guidance when you need it, people when you need more.</h3><p>My AI offers lightweight everyday guidance, while professional support stays a separate, visible path for when users need more than a recommendation.</p></div>
+      <div class="phones">
+        <div class="iphone" data-r="phone"><img src="orive/f-ai.webp" alt="My AI assistant screen" loading="lazy"></div>
+        <div class="iphone" data-r="phone" style="--d:100ms"><img src="orive/f-experts.webp" alt="List of wellness professionals" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="phone-row c3 flow-row" style="margin-top:clamp(36px,5vw,64px)">
+      <figure data-r="phone"><div class="iphone"><img src="orive/f-consult.webp" alt="Professional profile with appointment dates" loading="lazy"></div><figcaption>Profile</figcaption></figure>
+      <figure data-r="phone" style="--d:100ms"><div class="iphone"><img src="orive-appointments.webp" alt="Appointment time slots" loading="lazy"></div><figcaption>Choose a time</figcaption></figure>
+      <figure data-r="phone" style="--d:200ms"><div class="iphone"><img src="orive-booked.webp" alt="Appointment booked confirmation" loading="lazy"></div><figcaption>Booked</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">15</span> Prototype walkthrough</span>
+    <div class="prose wide">
+      <h2>Two core flows, end to end</h2>
+      <p style="max-width:66ch">The clickable Figma prototype covers Orivé’s two most important journeys: getting set up, and getting help from a real expert.</p>
+      <div class="walk2">
+        <figure data-r="img"><div class="walk-gif"><img src="orive/orive-onboarding.gif" alt="Prototype walkthrough: onboarding, sign-up and the health assessment, ending on Home" loading="lazy"></div><figcaption><b>Onboarding &amp; assessment</b>Splash, onboarding, sign-up and the one-question-at-a-time health assessment, ending on Home.</figcaption></figure>
+        <figure data-r="img" style="--d:120ms"><div class="walk-gif"><img src="orive/orive-booking.gif" alt="Prototype walkthrough: booking an appointment with an expert" loading="lazy"></div><figcaption><b>Booking an appointment</b>From Home to Consultations, choosing an expert, picking a date and time, and confirming the booking.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">16</span> Design system</span>
+    <div class="prose wide">
+      <h2>A system to build on</h2>
+      <p style="max-width:66ch">A small palette and a single typeface keep every screen consistent.</p>
+      <div class="sys">
         <div class="sw" style="--c:#6A2C3A"><i></i><b>Maroon</b><span>#6A2C3A · buttons, headings</span></div>
         <div class="sw" style="--c:#611E2D"><i></i><b>Wine</b><span>#611E2D · icons, active states</span></div>
         <div class="sw" style="--c:#FDFAF6"><i></i><b>Cream</b><span>#FDFAF6 · cards, surfaces</span></div>
@@ -824,34 +1077,34 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin-top:18px}
         <div class="sw" style="--c:#FAEFE9"><i></i><b>Blush</b><span>#FAEFE9 · illustrations</span></div>
         <div class="sw" style="--c:#FFFFFF"><i></i><b>White</b><span>#FFFFFF · background</span></div>
       </div>
-      <div class="type-spec" data-r>
+      <div class="type-spec">
         <span class="label">Typeface · IBM Plex Sans</span>
         <p class="t1">Every journey begins with you</p>
         <p class="t2">What is your primary wellness goal?</p>
-        <p class="t3">Build strength using just your bodyweight.</p>
+        <p class="t3">Build strength using just your bodyweight. This full-body circuit improves strength, stability and endurance.</p>
       </div>
     </div>
   </section>
 
-  <section class="block">
-    <span class="label"><span class="num">07</span> Final design</span>
-    <div class="prose wide">
-      <h2 data-r>Two core flows, end to end</h2>
-      <div class="walk2">
-        <figure data-r="img"><div class="walk-gif"><img src="orive/orive-onboarding.gif" alt="Prototype walkthrough: onboarding, sign-up and the health assessment, ending on Home" loading="lazy"></div><figcaption><b>Getting set up</b>One question at a time, skippable, ending on a short daily plan.</figcaption></figure>
-        <figure data-r="img" style="--d:120ms"><div class="walk-gif"><img src="orive/orive-booking.gif" alt="Prototype walkthrough: booking an appointment with an expert" loading="lazy"></div><figcaption><b>Getting real help</b>From Home to a booked expert in a few taps.</figcaption></figure>
-      </div>
+  <section class="feat">
+    <div class="sec-head"><h2 data-r style="font-size:clamp(28px,3.4vw,44px)">More screens</h2><span class="label">Scroll →</span></div>
+    <div class="strip" data-r="img">
+      <figure><div class="iphone"><img src="orive/f-signup.webp" alt="Sign up" loading="lazy"></div></figure>
+      <figure><div class="iphone"><img src="orive/f-active.webp" alt="Assessment: activity level" loading="lazy"></div></figure>
+      <figure><div class="iphone"><img src="orive-filters.webp" alt="Workout filters" loading="lazy"></div></figure>
+      <figure><div class="iphone"><img src="orive/f-workout-playing.webp" alt="Workout in progress" loading="lazy"></div></figure>
+      <figure><div class="iphone"><img src="orive/f-cat-consult.webp" alt="Consultation categories" loading="lazy"></div></figure>
+      <figure><div class="iphone"><img src="orive-onb2.webp" alt="Onboarding: Find your balance" loading="lazy"></div></figure>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">08</span> What I learned</span>
+    <span class="label"><span class="num">17</span> What I learned</span>
     <div data-r class="prose">
       <h2>The hardest part was what to leave out.</h2>
-      <p>Research kept pushing toward shorter interactions, flexible tracking and a clear line between AI guidance and human support.</p>
+      <p>Orivé became a complete high-fidelity iOS design: onboarding, an 8-question health assessment, workouts, everyday logs, My AI and a full booking flow, in one consistent visual system. Research kept pushing toward shorter interactions, flexible tracking and a clear line between AI guidance and human support.</p>
     </div>
   </section>
-
   <a class="next" href="#crewcares"><div><span class="label">Next project</span><h2>CrewCares</h2></div><span class="btn ghost">View <span class="arr">↗</span></span></a>
 </main>
 
