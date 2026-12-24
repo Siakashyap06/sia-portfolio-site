@@ -1248,21 +1248,29 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin-top:18px}
 
 <!-- ================= NOOK ================= -->
 <main class="view wrap" id="v-nook" data-view="nook" hidden>
+  <style>
+    #v-nook .rules div{border-top-color:#496952}
+    .nk-status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+    .nk-status div{border-radius:12px;padding:14px 16px;display:grid;gap:4px}
+    .nk-status b{font-weight:600;font-size:15px}
+    .nk-status span{font-size:13px;opacity:.85}
+    @media(max-width:720px){.nk-status{grid-template-columns:1fr}}
+  </style>
   <section class="cs-top">
     <a class="back" href="#product-design">← Product Design</a>
     <span class="label">UI/UX case study · Mobile web app</span>
     <h1 class="cs-title">Nook</h1>
-    <p class="cs-sub">Find a café seat before you walk over, with live crowd updates from the people already there.</p>
+    <p class="cs-sub">How might people know if a café has a seat before they walk over?</p>
     <div class="tldr">
       <div><span class="label">Problem</span><p>People lose work time walking to cafés with no seats, because no one can tell if there’s room right now.</p></div>
-      <div><span class="label">My role</span><p><strong>Sole Product Designer &amp; Developer</strong></p><p>Concept, flows, UI, usability testing and the working MVP.</p></div>
-      <div><span class="label">Outcome</span><p>A working mobile MVP with a live crowd map, a “when to go” chart, and a two-tap update that earns perks at nearby cafés.</p></div>
+      <div><span class="label">Insight</span><p>Ratings say a café is good. Only the people inside know if there’s a seat.</p></div>
+      <div><span class="label">Result</span><p>A working mobile MVP with a live crowd map and a two-tap update that earns perks at nearby cafés.</p></div>
     </div>
     <div class="facts">
+      <div><span class="label">Role</span><p>Sole product designer &amp; developer</p></div>
       <div><span class="label">Timeline</span><p>6 weeks</p></div>
-      <div><span class="label">Year</span><p>2026</p></div>
-      <div><span class="label">Platform</span><p>Mobile web app</p></div>
       <div><span class="label">Tools</span><p>Figma, Figma Make, Claude Code, GitHub Pages</p></div>
+      <div><span class="label">Year</span><p>2026</p></div>
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:22px"><a class="btn" href="https://siakashyap06.github.io/little-space/" target="_blank" rel="noopener">Try the MVP <span class="arr">↗</span></a></div>
   </section>
@@ -1272,98 +1280,99 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin-top:18px}
   <section class="block">
     <span class="label"><span class="num">01</span> The problem</span>
     <div data-r class="prose">
-      <h2>The real problem isn’t finding a café. It’s not knowing if there’s a seat right now.</h2>
-      <p><strong>Stripped down:</strong> students and remote workers don’t need a better café list. They need to start working sooner. The one thing they can’t know before walking over is whether there’s a free seat, and every wrong guess costs a walk and lost work time.</p>
-      <p class="statement">How might we let people know, before they leave, whether a nearby café has room right now?</p>
-      <p><strong>Thinking a step further:</strong> if everyone checks the same live status, the “quiet” café fills up fast, so an old update is worse than none. That meant every status had to show how fresh it is, people needed a reason to keep sharing, and perks during quiet hours help spread people out instead of sending everyone to one place.</p>
+      <h2>Every wrong guess costs a walk and lost work time.</h2>
+      <p>Students and remote workers pick a café, walk over, and find every seat taken. Then they do it again.</p>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">02</span> The insight</span>
+    <span class="label"><span class="num">02</span> Stripped down</span>
     <div data-r class="prose">
-      <p class="statement">Ratings tell you a café is good. Nobody tells you if it has a seat right now.</p>
-      <p>Popular times are estimates and reviews are weeks old. The people in the café right now know best.</p>
+      <h2>They don’t need a better café list. They need to start working sooner.</h2>
+      <p>Popular times are estimates and reviews are weeks old. The one thing nobody can tell you is whether there’s a seat right now, and the people already inside know best.</p>
+      <p class="statement">How might we let people know, before they leave, whether a nearby café has room right now?</p>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">03</span> Sketching</span>
-    <div class="prose wide">
-      <h2>Three ideas, one direction</h2>
-      <p style="max-width:66ch">I sketched three concepts and took live café conditions forward.</p>
-      <div class="phone-row c3 nk-sk" data-r="img">
-        <figure><img src="nook/sketch-intent.webp" alt="Paper sketches of the intent-based concept" loading="lazy"><figcaption>Intent-based matching</figcaption></figure>
-        <figure class="on"><img src="nook/sketch-live.webp" alt="Paper sketches of the live conditions concept" loading="lazy"><figcaption><b>Live café conditions · chosen</b></figcaption></figure>
-        <figure><img src="nook/sketch-route.webp" alt="Paper sketches of the route planner concept" loading="lazy"><figcaption>Café-hopping route planner</figcaption></figure>
+    <span class="label"><span class="num">03</span> Thinking a step further</span>
+    <div data-r class="prose wide">
+      <h2>If everyone checks the same live status, the quiet café fills up.</h2>
+      <p style="max-width:66ch">An old update is worse than none, and a café marked “Very busy” could lose customers. Three rules came out of that:</p>
+      <div class="rules">
+        <div><b>Show how fresh it is</b><span>Every status shows when it was updated and how many reports it’s based on.</span></div>
+        <div><b>Give a reason to share</b><span>Each update earns +10 points toward café perks.</span></div>
+        <div><b>Spread people out</b><span>Perks run during quiet hours, so cafés gain too.</span></div>
       </div>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">04</span> The solution</span>
+    <span class="label"><span class="num">04</span> Process</span>
     <div class="prose wide">
-      <h2>Nook in three moves</h2>
-      <div class="phone-row c3" data-r="img">
-        <figure><div class="iphone"><img src="nook/app-map.webp" alt="Map of cafés with crowd-level pins" loading="lazy"></div><figcaption><b>See it on the map</b>Every pin shows how busy a café is right now.</figcaption></figure>
-        <figure><div class="iphone"><img src="nook/app-details.webp" alt="Café details with a when-to-go chart" loading="lazy"></div><figcaption><b>Decide in one tap</b>Live status, when it’s usually quieter, and reviews.</figcaption></figure>
-        <figure><div class="iphone"><img src="nook/app-update1.webp" alt="Share an update with a +10 points card" loading="lazy"></div><figcaption><b>Share an update</b>Two quick steps, +10 points toward café perks.</figcaption></figure>
+      <h2 data-r>From three sketches to a working app</h2>
+      <div class="proc" data-r="img">
+        <figure><div class="th"><img src="nook/sketch-live.webp" alt="Paper sketches of the live café conditions concept" loading="lazy"></div><figcaption><b>Sketch</b>Three concepts. Live café conditions won.</figcaption></figure>
+        <figure><div class="th"><img src="nook/v1-details.webp" alt="First Figma café details screen" loading="lazy"></div><figcaption><b>Figma flow</b>Find a café, check it, share an update.</figcaption></figure>
+        <figure><div class="th"><img src="nook/v2-details.webp" alt="Café details with update time and report count" loading="lazy"></div><figcaption><b>Usability test</b>Round 1: can people trust the status?</figcaption></figure>
+        <figure><div class="th"><img src="nook/app-confirm.webp" alt="Update confirmation with +10 points" loading="lazy"></div><figcaption><b>Critique</b>Round 2: why would anyone share?</figcaption></figure>
+        <figure><div class="th"><img src="nook/app-map.webp" alt="Working MVP map of cafés" loading="lazy"></div><figcaption><b>MVP test</b>Round 3: same tasks on the real app.</figcaption></figure>
       </div>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">05</span> Testing &amp; iteration</span>
+    <span class="label"><span class="num">05</span> What testing changed</span>
     <div class="prose wide">
-      <h2>Three rounds of feedback, four key changes</h2>
-      <div class="nk-tests" data-r>
-        <div><b>Round 1 · Usability test</b><span>Task-based test of the Figma flow: find a quiet café to work in, check it, share an update.</span></div>
-        <div><b>Round 2 · Critique</b><span>The flow worked, but why would users or cafés take part?</span></div>
-        <div><b>Round 3 · MVP test</b><span>The same tasks on the working mobile app.</span></div>
-      </div>
-      <p style="max-width:66ch;margin-top:6px">In every round I watched for two things: do people trust the status enough to decide, and is sharing quick enough to bother?</p>
+      <h2 data-r>Trust, not features, held people back</h2>
       <div class="changes">
         <article class="change-item">
           <div class="ba2"><figure><div class="iphone"><img src="nook/v1-details.webp" alt="Before: a single right-now status" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="nook/v2-details.webp" alt="After: status with update time, report count and confidence" loading="lazy"></div><figcaption>After</figcaption></figure></div>
-          <div class="change-copy"><span class="num">01</span><h3>A status with its evidence</h3><p>“Right now: Moderate” on its own felt like a guess. Now every status shows when it was updated, how many reports it’s based on, and a confidence level.</p><p class="why"><b>What testing showed · Round 1</b> Testers wanted to know how fresh a status was before trusting it. Trust, not more features, was what held them back.</p></div>
+          <div class="change-copy"><span class="num">01</span><h3>A status with its evidence</h3><p>Every status now shows when it was updated, how many reports it’s based on, and a confidence level.</p><p class="why"><b>Why</b> “Right now: Moderate” on its own felt like a guess.</p></div>
         </article>
-
         <article class="change-item">
           <div class="ba2"><figure><div class="iphone"><img src="nook/v2-thanks.webp" alt="Before: a thank-you with no reward" loading="lazy"></div><figcaption>Before</figcaption></figure><figure><div class="iphone"><img src="nook/app-confirm.webp" alt="After: +10 points earned" loading="lazy"></div><figcaption>After</figcaption></figure></div>
-          <div class="change-copy"><span class="num">02</span><h3>A reason to share</h3><p>Every update now earns +10 points, which unlock perks at nearby cafés during their quiet hours.</p><p class="why"><b>What critique showed · Round 2</b> Sharing helped strangers, not you, and a café marked “Very busy” could lose customers. Off-peak perks give both sides a reason to join.</p></div>
+          <div class="change-copy"><span class="num">02</span><h3>A reason to share</h3><p>Every update earns +10 points, unlocking perks at nearby cafés in their quiet hours.</p><p class="why"><b>Why</b> Sharing helped strangers, not you.</p></div>
         </article>
-
         <article class="change-item">
           <div class="ba2"><figure><div class="iphone"><img src="nook/v3-explore.webp" alt="Before: a preview screen between map and café" loading="lazy"></div><figcaption>Before · Figma</figcaption></figure><figure><div class="iphone"><img src="nook/app-map.webp" alt="After: the map is the main screen" loading="lazy"></div><figcaption>After · MVP</figcaption></figure></div>
-          <div class="change-copy"><span class="num">03</span><h3>Less reading, more map</h3><p>The map became the home screen. Pins show café names and crowd level, and getting to a café takes two taps instead of three.</p><p class="why"><b>What testing showed · Round 3</b> The header took half the screen and an extra preview step sat between the map and the café. Fewer steps got people to a decision faster.</p></div>
+          <div class="change-copy"><span class="num">03</span><h3>Less reading, more map</h3><p>The map became home. Getting to a café takes two taps instead of three.</p><p class="why"><b>Why</b> The header took half the screen, with an extra step before the café.</p></div>
         </article>
-
-        <article class="change-item">
-          <div class="ba2"><figure><div class="iphone"><img src="nook/v3-step1.webp" alt="Before: long options and an ignored points note" loading="lazy"></div><figcaption>Before · Figma</figcaption></figure><figure><div class="iphone"><img src="nook/app-update1.webp" alt="After: short options and a +10 points card" loading="lazy"></div><figcaption>After · MVP</figcaption></figure></div>
-          <div class="change-copy"><span class="num">04</span><h3>The reward shows up when you act</h3><p>Options got shorter, and the +10 points card now appears right after you tap.</p><p class="why"><b>What testing showed · Round 3</b> The points note at the bottom got ignored, so the reward wasn’t motivating anyone. Moving it to the moment of action made it visible.</p></div>
-        </article>
-
       </div>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">06</span> More from feedback</span>
+    <span class="label"><span class="num">06</span> Visual system</span>
     <div class="prose wide">
-      <h2>Built around how people use it</h2>
-      <div class="phone-row c4" data-r="img">
-        <figure><div class="iphone"><img src="nook/app-saved.webp" alt="Saved: Quiet now list" loading="lazy"></div><figcaption><b>Quiet now</b>Saved places plus a live list of quiet cafés.</figcaption></figure>
-        <figure><div class="iphone"><img src="nook/app-filters.webp" alt="Grouped filters" loading="lazy"></div><figcaption><b>Grouped filters</b>Wi-Fi, outlets, seats free now and more.</figcaption></figure>
-        <figure><div class="iphone"><img src="nook/app-area.webp" alt="Choose an area" loading="lazy"></div><figcaption><b>Any neighborhood</b>Jump to 7 NYC neighborhoods.</figcaption></figure>
-        <figure><div class="iphone"><img src="nook/app-me.webp" alt="Me tab with points and rewards" loading="lazy"></div><figcaption><b>A simple Me tab</b>Points, nearby rewards and codes.</figcaption></figure>
+      <h2 data-r>Calm green, and colour that means something</h2>
+      <p style="max-width:66ch" data-r>The only strong colours in Nook are the crowd levels, so you can read the map at a glance. Everything else stays quiet, set in Inter.</p>
+      <div class="nk-status" data-r>
+        <div style="background:#e8eee5;color:#496952"><b>● Quiet</b><span>#496952 · not busy</span></div>
+        <div style="background:#f3ecdc;color:#936d32"><b>● Moderate</b><span>#B07D2C · moderately busy</span></div>
+        <div style="background:#f8e3dd;color:#b23b2a"><b>● Very busy</b><span>#C0442F · very busy</span></div>
+      </div>
+      <div class="sys" data-r style="margin-top:14px;grid-template-columns:repeat(6,minmax(0,1fr))">
+        <div class="sw" style="--c:#496952"><i></i><b>Forest</b><span>#496952 · brand, quiet</span></div>
+        <div class="sw" style="--c:#252E29"><i></i><b>Ink</b><span>#252E29 · text</span></div>
+        <div class="sw" style="--c:#6E776F"><i></i><b>Moss</b><span>#6E776F · secondary text</span></div>
+        <div class="sw" style="--c:#DFE3D9"><i></i><b>Line</b><span>#DFE3D9 · borders</span></div>
+        <div class="sw" style="--c:#F8F7F2"><i></i><b>Canvas</b><span>#F8F7F2 · background</span></div>
+        <div class="sw" style="--c:#FFFFFF"><i></i><b>White</b><span>#FFFFFF · cards</span></div>
+      </div>
+      <div class="type-spec" data-r style="font-family:Inter,system-ui,sans-serif">
+        <span class="label">Typeface · Inter</span>
+        <p class="t1" style="font-family:Inter,system-ui,sans-serif;color:#252e29">Plenty of seats</p>
+        <p class="t2" style="font-family:Inter,system-ui,sans-serif;color:#496952">Updated just now</p>
+        <p class="t3" style="font-family:Inter,system-ui,sans-serif">+10 points earned</p>
       </div>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">07</span> The MVP</span>
+    <span class="label"><span class="num">07</span> Final design</span>
     <div class="prose wide">
-      <h2>See it in action</h2>
+      <h2 data-r>The working MVP</h2>
       <div class="walk2">
         <figure data-r="img"><div class="walk-gif"><img src="nook/anim-find.webp?v=1" alt="Filtering for Wi-Fi and outlets, opening a café and checking when it’s quieter" loading="lazy"></div><figcaption><b>Finding a café</b>Filter, open a café, check when it’s quieter.</figcaption></figure>
         <figure data-r="img" style="--d:120ms"><div class="walk-gif"><img src="nook/anim-share.webp?v=1" alt="Sharing an update in two steps and earning +10 points" loading="lazy"></div><figcaption><b>Sharing an update</b>Two steps, then +10 points.</figcaption></figure>
@@ -1374,11 +1383,10 @@ h3.sub{font-size:clamp(24px,2.6vw,32px);margin-top:18px}
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">08</span> Outcome</span>
+    <span class="label"><span class="num">08</span> What I learned</span>
     <div data-r class="prose">
-      <h2>Trust is the real feature</h2>
-      <p>Testing kept coming back to one question: does the crowd status feel trustworthy enough to decide where to go? Showing the evidence behind every status, and giving people a reason to share, mattered more than visual polish.</p>
-      <p>Next, I’d like to add more filters and scale Nook beyond the Lower East Side to all of New York City.</p>
+      <h2>Trust is the real feature.</h2>
+      <p>Showing the evidence behind every status, and giving people a reason to share, mattered more than visual polish. Next: more filters, and all of New York beyond the Lower East Side.</p>
     </div>
   </section>
 
@@ -2035,15 +2043,21 @@ button:hover{
       .am-cmp div{grid-template-columns:1fr!important}.am-cmp span:last-child{grid-column:1!important}.am-cmp i{display:none}
       .am-split{grid-template-columns:1fr}.am-phone{max-width:300px;margin-inline:auto}
     }
+      #v-accountability-map .rules div{border-top-color:#B23B2A}
   </style>
   <section class="cs-top">
     <a class="back" href="#interaction-design">← Interaction &amp; Experience Design</a>
-    <span class="label">Speculative design · New York, 2035</span>
+    <span class="label">Speculative design · A parallel New York, 2035</span>
     <h1 class="cs-title">The Accountability Map</h1>
-    <p class="cs-sub">When a woman feels unsafe, the person in charge of that space has to answer for it.</p>
+    <p class="cs-sub">What if, when a woman feels unsafe, the person in charge of that space had to answer for it?</p>
+    <div class="tldr">
+      <div><span class="label">Problem</span><p>Today, staying safe is treated as her job. The space where it happened never changes.</p></div>
+      <div><span class="label">The speculation</span><p>A parallel New York where every space has a named owner who has to respond, in public.</p></div>
+      <div><span class="label">What I built</span><p>Three working pieces of that world: a text-based safety helper, the owner’s console, and a 3D station.</p></div>
+    </div>
     <div class="facts">
       <div><span class="label">Role</span><p>Solo project</p></div>
-      <div><span class="label">What I made</span><p>A text-based safety helper, an owner console, a 3D world</p></div>
+      <div><span class="label">Type</span><p>Speculative design</p></div>
       <div><span class="label">Built with</span><p>React · JavaScript · Three.js</p></div>
       <div><span class="label">Year</span><p>2026</p></div>
     </div>
@@ -2060,17 +2074,29 @@ button:hover{
     <span class="label"><span class="num">01</span> The problem</span>
     <div data-r class="prose wide">
       <h2>Right now, staying safe is treated as her job.</h2>
-      <p>77% of women under 40 were followed in the past year in a way that made them feel unsafe. 63% of people surveyed had been sexually harassed on the NYC subway. So she adapts: her route, her clothes, her timing. The space where it happened never changes, and whoever runs it never has to answer for it.</p>
-      <p class="statement">What if the person in charge of a space had to answer for what happens in it?</p>
+      <div class="stats am-3">
+        <div><b>77%</b><span>of women under 40 were followed in the past year in a way that made them feel unsafe</span></div>
+        <div><b>63%</b><span>of people surveyed had been sexually harassed on the NYC subway</span></div>
+        <div><b>She adapts.</b><span>Her route, her clothes, her timing. The space never changes.</span></div>
+      </div>
       <p class="cap">Sources: ILR School, Cornell × Hollaback! street harassment survey; Manhattan Borough President, “Hidden in Plain Sight” subway survey.</p>
     </div>
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">02</span> The world · 2035</span>
+    <span class="label"><span class="num">02</span> Stripped down</span>
+    <div data-r class="prose">
+      <h2>The problem isn’t that she doesn’t report. It’s that nobody has to answer.</h2>
+      <p>She can call the police, or do nothing. Either way, whoever runs the station, street or bar is never on the hook.</p>
+      <p class="statement">What if the person in charge of a space had to answer for what happens in it?</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">03</span> The speculative world</span>
     <div data-r class="prose wide">
-      <h2>Every station, street, bar and building has a named owner.</h2>
-      <p>When someone feels unsafe there, it goes straight to that owner and onto their public record. They have to respond.</p>
+      <h2>A parallel New York, 2035</h2>
+      <p style="max-width:66ch">This is speculative design: instead of a product for today, I built a parallel world to test the idea. In this New York, every station, street, bar and building has a named owner. When someone feels unsafe there, it goes straight to that owner and onto their public record.</p>
       <div class="decisions am-cmp">
         <div><b>Who carries safety</b><span>Her: routes, clothes, timing</span><i>→</i><span>The owner of the space</span></div>
         <div><b>How she reports</b><span>Police, or nothing at all</span><i>→</i><span>Three taps, anonymous</span></div>
@@ -2080,7 +2106,37 @@ button:hover{
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">03</span> For her · Safely</span>
+    <span class="label"><span class="num">04</span> Thinking a step further</span>
+    <div class="prose wide">
+      <div data-r>
+        <h2>If owners are judged by reports, they’ll try to stop the reports.</h2>
+        <p style="max-width:66ch">He can’t silence one woman, so he silences everyone: he pauses reporting “for maintenance,” and his station looks safe. The system had to be designed for that.</p>
+      </div>
+      <figure class="am-mac" data-r="img"><img src="accmap/mac-pause.webp" alt="Owner Console dialog: Pause rider reporting, with a required reason and a warning that every minute is published" loading="lazy"></figure>
+      <div class="rules" data-r>
+        <div><b>Anonymous both ways</b><span>He can never find out who reported.</span></div>
+        <div><b>Pausing is never free</b><span>A reason is recorded, and every paused minute goes on the public map.</span></div>
+        <div><b>Silence shows up</b><span>Over 15 minutes a month triggers an audit. An auditor watches for reports that suddenly stop.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">05</span> Process</span>
+    <div class="prose wide">
+      <h2 data-r>From a statistic to a world you can walk through</h2>
+      <div class="proc" data-r="img">
+        <figure><div class="th" style="display:grid;place-content:center;gap:6px;padding:14px;background:#252220;color:#F2EBE6;text-align:center"><span style="font-family:var(--serif);font-size:clamp(26px,3vw,40px);line-height:1">77%</span><span style="font-size:12px;font-family:var(--mono);opacity:.8">followed</span><span style="font-family:var(--serif);font-size:clamp(26px,3vw,40px);line-height:1;margin-top:8px">63%</span><span style="font-size:12px;font-family:var(--mono);opacity:.8">harassed</span></div><figcaption><b>Research</b>Who carries safety today.</figcaption></figure>
+        <figure><div class="th"><img src="accmap/am-street.jpg" alt="Street entrance in the 3D world" loading="lazy"></div><figcaption><b>Build the world</b>Every space gets a named owner.</figcaption></figure>
+        <figure><div class="th" style="display:grid;place-content:center;gap:6px;padding:14px;background:#252220;color:#F2EBE6;text-align:center;font-family:var(--serif);font-size:20px;line-height:1.5"><span>Rider</span><span>Owner</span><span>Auditor</span></div><figcaption><b>Three people</b>Lena, 23 · Daniel, 46 · Renee, 38.</figcaption></figure>
+        <figure><div class="th"><img src="accmap/am-console-live.jpg" alt="Owner Console live map" loading="lazy"></div><figcaption><b>Build three pieces</b>Safely, the console, the 3D station.</figcaption></figure>
+        <figure><div class="th"><img src="accmap/am-platform.jpg" alt="Platform board showing reporting paused" loading="lazy"></div><figcaption><b>Stress-test it</b>How would an owner game it?</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="label"><span class="num">06</span> For her · Safely</span>
     <div class="prose wide">
       <div class="am-split">
         <div class="am-phone" data-r="phone"><img src="accmap/safely-iphone.webp" alt="Safely on an iPhone: she texts SOS, taps Send help: staff only, watches help arrive in a live card, then taps I'm safe now" loading="lazy"></div>
@@ -2099,7 +2155,7 @@ button:hover{
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">04</span> For the owner · Owner Console</span>
+    <span class="label"><span class="num">07</span> For the owner · Owner Console</span>
     <div class="prose wide">
       <div data-r>
         <h2>“Tell me what matters most right now.”</h2>
@@ -2119,7 +2175,7 @@ button:hover{
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">05</span> Inside the world</span>
+    <span class="label"><span class="num">08</span> Inside the world</span>
     <div class="prose wide">
       <div data-r>
         <h2>Accountability you can see from the platform</h2>
@@ -2138,22 +2194,7 @@ button:hover{
   </section>
 
   <section class="block">
-    <span class="label"><span class="num">06</span> The second-order effect</span>
-    <div class="prose wide">
-      <div data-r>
-        <p class="statement big">He can’t silence one woman, so he silences everyone.</p>
-        <p>Reports are anonymous, so the manager can never find out who reported. Instead he pauses reporting “for maintenance,” and his station shows as safe. It isn’t.</p>
-      </div>
-      <figure class="am-mac" data-r="img"><img src="accmap/mac-pause.webp" alt="Owner Console dialog: Pause rider reporting, with a required reason and a warning that every minute is published" loading="lazy"></figure>
-      <ol class="steps" data-r>
-        <li><span><b>Pausing is possible, never free</b>He has to pick a reason, which is recorded for audit.</span></li>
-        <li><span><b>Silence shows up too</b>Every paused minute is published on the public map. More than 15 minutes in a month triggers a Transit Safety Board audit.</span></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="block">
-    <span class="label"><span class="num">07</span> The question it leaves</span>
+    <span class="label"><span class="num">09</span> The question it leaves</span>
     <div data-r class="prose wide">
       <p class="statement big">What happens when safety becomes someone else’s job, and they can game it?</p>
     </div>
